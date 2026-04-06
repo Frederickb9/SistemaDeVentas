@@ -1,0 +1,14 @@
+{
+  "name": "sistemadeventas-root",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "dev": "concurrently \"npm run client\" \"npm run server\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "vite": "^8.0.5"
+  }
+}
